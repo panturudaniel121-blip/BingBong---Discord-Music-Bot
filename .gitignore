@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+default_playlist.txt
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
